@@ -26,6 +26,7 @@ Rather than domination, exploitation, or passive preservation, Natural Complemen
 
 - [January 16, 2025 — Urban heat island mitigation and urban water circulation](https://github.com/InchaComisho/Urban-Water-Circulation-System-UEPWI/blob/main/docs/ORIGIN_2025-01-16.md)
 - [January 21, 2025 — Japan's forest restoration and regional circulation concept](./docs/ORIGIN_2025-01-21_FORESTS.md) | [日本語版](./docs/ORIGIN_2025-01-21_FORESTS_ja.md)
+- [January 21–28, 2025 — Desert regeneration, artificial freshwater and seawater lakes, and a long-term water city concept](./docs/ORIGIN_2025-01-21_TO_28_DESERT_REGENERATION.md) | [日本語版](./docs/ORIGIN_2025-01-21_TO_28_DESERT_REGENERATION_ja.md)
 - [January 22, 2025 — New settlements and self-sustaining double-pyramid facilities](./docs/ORIGIN_2025-01-22_SETTLEMENTS.md) | [日本語版](./docs/ORIGIN_2025-01-22_SETTLEMENTS_ja.md)
 - [January 23, 2025 — Next-generation solar power and community education and living hubs](./docs/ORIGIN_2025-01-23_SOLAR_EDUCATION.md) | [日本語版](./docs/ORIGIN_2025-01-23_SOLAR_EDUCATION_ja.md)
 - [January 24, 2025 — Pyramid solar geometry, global standards and energy distribution](./docs/ORIGIN_2025-01-24_PYRAMID_STANDARD.md) | [日本語版](./docs/ORIGIN_2025-01-24_PYRAMID_STANDARD_ja.md)
