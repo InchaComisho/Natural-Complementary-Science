@@ -22,6 +22,13 @@ This paper proposes Natural Complementary Science, a new scientific paradigm gro
 
 Rather than domination, exploitation, or passive preservation, Natural Complementary Science establishes an equal, bidirectional relationship between humans and the natural world. By integrating existing scientific knowledge through six foundational principles—Natural Law, Harmony, Circulation, Structure, Order, and Wa—this framework offers a coherent path toward ecological restoration, climate stabilization, and long-term civilizational continuity.
 
+## Historical Origins (January 2025)
+
+- [January 16, 2025 — Urban heat island mitigation and urban water circulation](https://github.com/InchaComisho/Urban-Water-Circulation-System-UEPWI/blob/main/docs/ORIGIN_2025-01-16.md)
+- [January 21, 2025 — Japan's forest restoration and regional circulation concept](./docs/ORIGIN_2025-01-21_FORESTS.md) | [日本語版](./docs/ORIGIN_2025-01-21_FORESTS_ja.md)
+
+These retrospective accounts document the author's early dialogues with a Poe assistant, before the later formalization of Natural Complementary Science.
+
 ## Featured Simulation: Civilizational Survival Model
 
 [![Civilizational Survival Model graph](./simulations/civilization_survival_model/outputs/civilization_survival_index.png)](./simulations/civilization_survival_model/README.md)
