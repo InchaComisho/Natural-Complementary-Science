@@ -20,6 +20,7 @@
 
 - [2025年1月16日：ヒートアイランド対策から都市水循環構想へ](https://github.com/InchaComisho/Urban-Water-Circulation-System-UEPWI/blob/main/docs/ORIGIN_2025-01-16_ja.md)
 - [2025年1月21日：日本の森林再生と地域循環の原構想](./docs/ORIGIN_2025-01-21_FORESTS_ja.md) | [English version](./docs/ORIGIN_2025-01-21_FORESTS.md)
+- [2025年1月21日〜28日：砂漠緑地化・人工淡水湖と海水湖・水上都市への長期構想](./docs/ORIGIN_2025-01-21_TO_28_DESERT_REGENERATION_ja.md) | [English version](./docs/ORIGIN_2025-01-21_TO_28_DESERT_REGENERATION.md)
 - [2025年1月22日：新居住区・上下ピラミッド型自立循環施設の原構想](./docs/ORIGIN_2025-01-22_SETTLEMENTS_ja.md) | [English version](./docs/ORIGIN_2025-01-22_SETTLEMENTS.md)
 - [2025年1月23日：次世代太陽光発電と地域教育・生活拠点の原構想](./docs/ORIGIN_2025-01-23_SOLAR_EDUCATION_ja.md) | [English version](./docs/ORIGIN_2025-01-23_SOLAR_EDUCATION.md)
 - [2025年1月24日：ピラミッド発電の形状・世界共通規格・エネルギー流通の原構想](./docs/ORIGIN_2025-01-24_PYRAMID_STANDARD_ja.md) | [English version](./docs/ORIGIN_2025-01-24_PYRAMID_STANDARD.md)
