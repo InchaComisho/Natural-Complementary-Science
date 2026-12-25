@@ -20,6 +20,7 @@
 
 - [2025年1月16日：ヒートアイランド対策から都市水循環構想へ](https://github.com/InchaComisho/Urban-Water-Circulation-System-UEPWI/blob/main/docs/ORIGIN_2025-01-16_ja.md)
 - [2025年1月21日：日本の森林再生と地域循環の原構想](./docs/ORIGIN_2025-01-21_FORESTS_ja.md) | [English version](./docs/ORIGIN_2025-01-21_FORESTS.md)
+- [2025年1月22日：新居住区・上下ピラミッド型自立循環施設の原構想](./docs/ORIGIN_2025-01-22_SETTLEMENTS_ja.md) | [English version](./docs/ORIGIN_2025-01-22_SETTLEMENTS.md)
 
 自然補完科学の体系化以前に行われた、Poeアシスタントとの初期の構想形成を回顧的に整理した記録です。
 
