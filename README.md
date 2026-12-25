@@ -26,6 +26,7 @@ Rather than domination, exploitation, or passive preservation, Natural Complemen
 
 - [January 16, 2025 — Urban heat island mitigation and urban water circulation](https://github.com/InchaComisho/Urban-Water-Circulation-System-UEPWI/blob/main/docs/ORIGIN_2025-01-16.md)
 - [January 21, 2025 — Japan's forest restoration and regional circulation concept](./docs/ORIGIN_2025-01-21_FORESTS.md) | [日本語版](./docs/ORIGIN_2025-01-21_FORESTS_ja.md)
+- [January 22, 2025 — New settlements and self-sustaining double-pyramid facilities](./docs/ORIGIN_2025-01-22_SETTLEMENTS.md) | [日本語版](./docs/ORIGIN_2025-01-22_SETTLEMENTS_ja.md)
 
 These retrospective accounts document the author's early dialogues with a Poe assistant, before the later formalization of Natural Complementary Science.
 
