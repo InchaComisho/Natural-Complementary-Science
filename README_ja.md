@@ -16,6 +16,13 @@
 
 自然を支配するのでも、搾取するのでも、ただ手を出さずに保存するのでもなく、自然の循環が損なわれた部分を、人類の技術・知性・責任によって補助するという考え方です。
 
+## 構想の原点・形成史（2025年1月）
+
+- [2025年1月16日：ヒートアイランド対策から都市水循環構想へ](https://github.com/InchaComisho/Urban-Water-Circulation-System-UEPWI/blob/main/docs/ORIGIN_2025-01-16_ja.md)
+- [2025年1月21日：日本の森林再生と地域循環の原構想](./docs/ORIGIN_2025-01-21_FORESTS_ja.md) | [English version](./docs/ORIGIN_2025-01-21_FORESTS.md)
+
+自然補完科学の体系化以前に行われた、Poeアシスタントとの初期の構想形成を回顧的に整理した記録です。
+
 ## 注目シミュレーション：文明存続度モデル
 
 [![文明存続度モデルのグラフ](./simulations/civilization_survival_model/outputs/civilization_survival_index.png)](./simulations/civilization_survival_model/README_ja.md)
