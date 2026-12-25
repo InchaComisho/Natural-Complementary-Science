@@ -29,6 +29,9 @@ Rather than domination, exploitation, or passive preservation, Natural Complemen
 - [January 22, 2025 — New settlements and self-sustaining double-pyramid facilities](./docs/ORIGIN_2025-01-22_SETTLEMENTS.md) | [日本語版](./docs/ORIGIN_2025-01-22_SETTLEMENTS_ja.md)
 - [January 23, 2025 — Next-generation solar power and community education and living hubs](./docs/ORIGIN_2025-01-23_SOLAR_EDUCATION.md) | [日本語版](./docs/ORIGIN_2025-01-23_SOLAR_EDUCATION_ja.md)
 - [January 24, 2025 — Pyramid solar geometry, global standards and energy distribution](./docs/ORIGIN_2025-01-24_PYRAMID_STANDARD.md) | [日本語版](./docs/ORIGIN_2025-01-24_PYRAMID_STANDARD_ja.md)
+- [January 25, 2025 — Three-dimensional pyramid and octahedral solar power, and small disaster-support hubs](./docs/ORIGIN_2025-01-25_SOLAR_OCTAHEDRON.md) | [日本語版](./docs/ORIGIN_2025-01-25_SOLAR_OCTAHEDRON_ja.md)
+- [January 26, 2025 — Next-generation power stations and global standards for living infrastructure](./docs/ORIGIN_2025-01-26_POWER_STANDARDS.md) | [日本語版](./docs/ORIGIN_2025-01-26_POWER_STANDARDS_ja.md)
+- [January 26, 2025 — Abandoned village and rural regeneration through aquaculture, forests and regional economic circulation](./docs/ORIGIN_2025-01-26_RURAL_REGENERATION.md) | [日本語版](./docs/ORIGIN_2025-01-26_RURAL_REGENERATION_ja.md)
 
 These retrospective accounts document the author's early dialogues with a Poe assistant, before the later formalization of Natural Complementary Science.
 
