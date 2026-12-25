@@ -23,6 +23,9 @@
 - [2025年1月22日：新居住区・上下ピラミッド型自立循環施設の原構想](./docs/ORIGIN_2025-01-22_SETTLEMENTS_ja.md) | [English version](./docs/ORIGIN_2025-01-22_SETTLEMENTS.md)
 - [2025年1月23日：次世代太陽光発電と地域教育・生活拠点の原構想](./docs/ORIGIN_2025-01-23_SOLAR_EDUCATION_ja.md) | [English version](./docs/ORIGIN_2025-01-23_SOLAR_EDUCATION.md)
 - [2025年1月24日：ピラミッド発電の形状・世界共通規格・エネルギー流通の原構想](./docs/ORIGIN_2025-01-24_PYRAMID_STANDARD_ja.md) | [English version](./docs/ORIGIN_2025-01-24_PYRAMID_STANDARD.md)
+- [2025年1月25日：ピラミッド型発電の立体化・八面体発電・小型防災拠点](./docs/ORIGIN_2025-01-25_SOLAR_OCTAHEDRON_ja.md) | [English version](./docs/ORIGIN_2025-01-25_SOLAR_OCTAHEDRON.md)
+- [2025年1月26日：次世代発電所と生活設備の世界共通規格](./docs/ORIGIN_2025-01-26_POWER_STANDARDS_ja.md) | [English version](./docs/ORIGIN_2025-01-26_POWER_STANDARDS.md)
+- [2025年1月26日：廃村・過疎地域の再生と淡水養殖・森林・地域経済循環](./docs/ORIGIN_2025-01-26_RURAL_REGENERATION_ja.md) | [English version](./docs/ORIGIN_2025-01-26_RURAL_REGENERATION.md)
 
 自然補完科学の体系化以前に行われた、Poeアシスタントとの初期の構想形成を回顧的に整理した記録です。
 
